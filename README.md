@@ -1,13 +1,21 @@
 # IBM HR Attrition Analysis
 
-![Overview Dashboard](01-overview.png)
+![Overview](Overview.png)
+
+![People Factors](People%20%26%20Work-Factors.png)
+
+![Work and Pay Factors](Work%20%26%20Pay-Factors.png)
+
+![Distance and Education Factors](Distance%20%26%20Education-Factors.png)
+
+![Deep Dive Factors](Deep-Dive-Factors.png)
 
 ## Business Problem
-IBM is losing valuable employees. HR wants to understand WHY employees are leaving, WHO is most likely to leave, and WHAT can be done to reduce attrition.
+The company is losing employees. HR wants to understand why they leave, who is most likely to leave, and what can be done to reduce attrition.
 
 ## Dataset
 IBM HR Analytics Employee Attrition Dataset
-1,470 Employees | 35 Features | Attrition: Yes / No
+1,470 employees | 35 features | Attrition: Yes / No
 
 ## Tools Used
 Power BI | Power Query | DAX
@@ -15,27 +23,27 @@ Power BI | Power Query | DAX
 ## Data Cleaning (Power Query)
 - Removed duplicates and irrelevant columns (EmployeeCount, StandardHours, Over18)
 - Standardized categorical fields (Attrition, Gender, Marital Status, Overtime)
-- Created Age Groups, Salary Bands, and Tenure Groups for analysis
+- Created age groups, salary bands and tenure groups
 - Checked for missing values and fixed data types
 
-## Dashboard - 5 Pages
-1. **Overview** - Overview** - Total Employees, Attrition Rate, Attrition by Department
-2. **People Factors** - Attrition Analysis** - Attrition by Age, Gender, Marital Status, Overtime
-3. **Wor & Pay Factors** - Demographics** - Attrition by Education, Job Role, Distance From Home
-4. **Distance & Education Factors** - Performance & Satisfaction** - Job Satisfaction, Environment Satisfaction, Performance Rating vs Attrition
-5. **Deep Dive Factors - Monthly Income, Years at Company, Years Since Last Promotion vs Attrition
+## Dashboard: 5 Pages
+1. **Overview:** Attrition by job role, job level and years at company
+2. **People Factors:** Age, gender, travel, marital status and department
+3. **Work & Pay Factors:** Overtime, job satisfaction, pay, promotion and work-life balance
+4. **Distance & Education Factors:** Commute distance and income by education
+5. **Deep Dive Factors:** Environment, relationships, job involvement and education
 
 ## Key Insights
-1. **Attrition Rate: 16.1% - 237 out of 1,470 employees left**
-2. **Overtime is the major driver:** Employees who work Overtime leave at 30.5% vs 10.4% for No Overtime
-3. **Young employees leave most:** Age 18-25 have the highest attrition at 35.8%
-4. **Low salary = High attrition:** Employees earning < $3k/month leave at 28.6%
-5. **Sales Department has highest attrition:** [20.6%, followed by HR at 19.0%
-6. **Single employees leave more:** 25.5% vs Married 12.5%
-7. **New joiners leave early:** Employees with <2 Years at Company have 29.8% attrition
+1. **Attrition rate is 16.1%:** 237 of 1,470 employees left
+2. **Overtime is a major driver:** 30.5% leave with overtime vs 10.4% without
+3. **Young employees leave most:** 35.8% attrition at ages 18–25
+4. **Low pay goes with higher attrition:** 28.6% for employees earning under $3k a month
+5. **Sales has the highest department attrition:** 20.6%, followed by HR at 19.0%
+6. **Single employees leave more:** 25.5% vs 12.5% for married employees
+7. **New joiners leave early:** 29.8% attrition at 0–2 years
 
 ## Recommendations
-1. **Reduce Overtime:** Introduce overtime caps and extra staffing for Sales and R&D teams
-2. **Review Pay for Entry-Level Roles:** Increase salary / bonuses for employees earning < $3k with high performance
-3. **Focus Retention on First 2 Years:** Create mentorship and onboarding program for new hires
-4. **Improve Work-Life Balance:** Offer flexible work for employees with long Distance From Home
+1. **Reduce overtime:** Set overtime limits and review staffing
+2. **Review entry-level pay:** Focus on employees earning under $3k a month
+3. **Support the first 2 years:** Improve onboarding and mentorship
+4. **Ease long commutes:** Consider flexible work for affected roles
