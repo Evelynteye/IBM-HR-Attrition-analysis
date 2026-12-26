@@ -19,11 +19,11 @@ Power BI | Power Query | DAX
 - Checked for missing values and fixed data types
 
 ## Dashboard - 5 Pages
-1. **01 - Overview** - Total Employees, Attrition Rate, Attrition by Department
-2. **02 - Attrition Analysis** - Attrition by Age, Gender, Marital Status, Overtime
-3. **03 - Demographics** - Attrition by Education, Job Role, Distance From Home
-4. **04 - Performance & Satisfaction** - Job Satisfaction, Environment Satisfaction, Performance Rating vs Attrition
-5. **05 - Salary & Tenure** - Monthly Income, Years at Company, Years Since Last Promotion vs Attrition
+1. **Overview** - Overview** - Total Employees, Attrition Rate, Attrition by Department
+2. **People Factors** - Attrition Analysis** - Attrition by Age, Gender, Marital Status, Overtime
+3. **Wor & Pay Factors** - Demographics** - Attrition by Education, Job Role, Distance From Home
+4. **Distance & Education Factors** - Performance & Satisfaction** - Job Satisfaction, Environment Satisfaction, Performance Rating vs Attrition
+5. **Deep Dive Factors - Monthly Income, Years at Company, Years Since Last Promotion vs Attrition
 
 ## Key Insights
 1. **Attrition Rate: 16.1% - 237 out of 1,470 employees left**
