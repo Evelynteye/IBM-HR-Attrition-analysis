@@ -26,13 +26,13 @@ Power BI | Power Query | DAX
 5. **05 - Salary & Tenure** - Monthly Income, Years at Company, Years Since Last Promotion vs Attrition
 
 ## Key Insights
-1. **Attrition Rate: [16.1]% - [237] out of 1,470 employees left**
-2. **Overtime is the #1 driver:** Employees who work Overtime leave at [X]% vs [X]% for No Overtime
-3. **Young employees leave most:** Age 18-25 have the highest attrition at [X]%
-4. **Low salary = High attrition:** Employees earning < $3k/month leave at [X]%
-5. **Sales Department has highest attrition:** [X]%, followed by HR at [X]%
-6. **Single employees leave more:** [X]% vs Married [X]%
-7. **New joiners leave early:** Employees with <2 Years at Company have [X]% attrition
+1. **Attrition Rate: 16.1% - 237 out of 1,470 employees left**
+2. **Overtime is the major driver:** Employees who work Overtime leave at 30.5% vs 10.4% for No Overtime
+3. **Young employees leave most:** Age 18-25 have the highest attrition at 35.8%
+4. **Low salary = High attrition:** Employees earning < $3k/month leave at 28.6%
+5. **Sales Department has highest attrition:** [20.6%, followed by HR at 19.0%
+6. **Single employees leave more:** 25.5% vs Married 12.5%
+7. **New joiners leave early:** Employees with <2 Years at Company have 29.8% attrition
 
 ## Recommendations
 1. **Reduce Overtime:** Introduce overtime caps and extra staffing for Sales and R&D teams
